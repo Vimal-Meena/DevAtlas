@@ -26,7 +26,7 @@ const FeatureList = [
     darkSvg: require("@site/src/assets/notes-image-dark/javascript-dark.svg").default,
     description:
       "JavaScript is the programming language of the web, enabling dynamic, interactive, and responsive user experiences across browsers and servers.",
-    link: "/notes/javascript/introduction",
+    link: "#",
   },
   {
     title: "React",
@@ -34,7 +34,7 @@ const FeatureList = [
     darkSvg: require("@site/src/assets/notes-image-dark/react-dark.svg").default,
     description:
       "React is a JavaScript library for building fast, reusable, and component-based user interfaces for modern web applications.",
-    link: "/notes/react/introduction",
+    link: "#",
   },
   {
     title: "Next.js",
@@ -42,7 +42,7 @@ const FeatureList = [
     darkSvg: require("@site/src/assets/notes-image-dark/nextjs-dark.svg").default,
     description:
       "Next.js is a React framework that provides routing, server-side rendering, static site generation, and full-stack capabilities for production-ready applications.",
-    link: "/notes/nextjs/introduction",
+    link: "#",
   },
   {
     title: "Python",
@@ -50,7 +50,7 @@ const FeatureList = [
     darkSvg: require("@site/src/assets/notes-image-dark/python-dark.svg").default,
     description:
       "Python is a high-level, interpreted programming language known for its simple syntax, versatility, and extensive ecosystem for web development, automation, data science, machine learning, and artificial intelligence.",
-    link: "/notes/python/introduction",
+    link: "#",
   },
 ];
 

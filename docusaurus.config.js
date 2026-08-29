@@ -162,7 +162,7 @@ const config = {
             items: [
               {
                 label: "JavaScript",
-                to: "/notes/javascript/introduction",
+                to: "#",
               },
               {
                 label: "Java",
@@ -170,7 +170,7 @@ const config = {
               },
               {
                 label: "Python",
-                to: "/notes/python/introduction",
+                to: "#",
               },              
             ],
           },
@@ -183,7 +183,7 @@ const config = {
               },
               {
                 label: "Next.js",
-                to: "/notes/nextjs/introduction",
+                to: "#",
               },
             ],
           },
@@ -192,11 +192,11 @@ const config = {
             items: [
               {
                 label: "Docker",
-                to: "/notes/docker/introduction",
+                to: "#",
               },
               {
                 label: "Kubernetes",
-                to: "/notes/kubernetes/introduction",
+                to: "#",
               },
             ],
           },
