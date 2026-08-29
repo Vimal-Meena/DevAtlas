@@ -1,0 +1,165 @@
+/**
+ * DevAtlas Global Styles
+ * Built on top of Docusaurus + Infima
+ */
+
+/* =====================================================
+   LIGHT THEME
+===================================================== */
+
+:root {
+  --ifm-color-primary: #2e8555;
+  --ifm-color-primary-dark: #29784c;
+  --ifm-color-primary-darker: #277148;
+  --ifm-color-primary-darkest: #205d3b;
+  --ifm-color-primary-light: #33925d;
+  --ifm-color-primary-lighter: #359962;
+  --ifm-color-primary-lightest: #3cad6e;
+
+  --ifm-code-font-size: 95%;
+
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* DevAtlas Custom Variables */
+  --devatlas-icon-size: 32px;
+  --devatlas-icon-gap: 10px;
+}
+
+/* =====================================================
+   Dark THEME
+===================================================== */
+
+[data-theme='dark'] {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+
+/* =====================================================
+   TECHNOLOGY SIDEBAR COMMON STYLING
+===================================================== */
+
+.sidebar-java-icon>div>a,
+.sidebar-java-icon>div>div,
+
+.sidebar-javascript-icon>div>a,
+.sidebar-javascript-icon>div>div,
+
+.sidebar-spring-icon>div>a,
+.sidebar-spring-icon>div>div,
+
+.sidebar-python-icon>div>a,
+.sidebar-python-icon>div>div {
+  display: flex;
+  align-items: center;
+
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+
+/* =====================================================
+   COMMON ICON STYLING
+===================================================== */
+
+.sidebar-java-icon>div>a::before,
+.sidebar-java-icon>div>div::before,
+
+.sidebar-javascript-icon>div>a::before,
+.sidebar-javascript-icon>div>div::before,
+
+.sidebar-spring-icon>div>a::before,
+.sidebar-spring-icon>div>div::before,
+
+.sidebar-python-icon>div>a::before,
+.sidebar-python-icon>div>div::before {
+  content: "";
+
+  width: var(--devatlas-icon-size);
+  height: var(--devatlas-icon-size);
+  min-width: var(--devatlas-icon-size);
+
+  margin-right: var(--devatlas-icon-gap);
+
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* =====================================================
+   LIGHT THEME ICONS
+===================================================== */
+
+.sidebar-java-icon>div>a::before,
+.sidebar-java-icon>div>div::before {
+  background-image: url("../assets/notes-image-light/java-light.svg");
+}
+
+.sidebar-javascript-icon>div>a::before,
+.sidebar-javascript-icon>div>div::before {
+  background-image: url("../assets/notes-image-light/javascript-light.svg");
+}
+
+.sidebar-spring-icon>div>a::before,
+.sidebar-spring-icon>div>div::before {
+  background-image: url("../assets/notes-image-light/spring-light.svg");
+}
+
+.sidebar-python-icon>div>a::before,
+.sidebar-python-icon>div>div::before {
+  background-image: url("../assets/notes-image-light/python-light.svg");
+}
+
+
+/* =====================================================
+   DARK THEME ICONS
+===================================================== */
+
+[data-theme='dark'] .sidebar-java-icon>div>a::before,
+[data-theme='dark'] .sidebar-java-icon>div>div::before {
+  background-image: url("../assets/notes-image-dark/java-dark.svg");
+}
+
+[data-theme='dark'] .sidebar-javascript-icon>div>a::before,
+[data-theme='dark'] .sidebar-javascript-icon>div>div::before {
+  background-image: url("../assets/notes-image-dark/javascript-dark.svg");
+}
+
+[data-theme='dark'] .sidebar-spring-icon>div>a::before,
+[data-theme='dark'] .sidebar-spring-icon>div>div::before {
+  background-image: url("../assets/notes-image-dark/spring-dark.svg");
+}
+
+[data-theme='dark'] .sidebar-python-icon>div>a::before,
+[data-theme='dark'] .sidebar-python-icon>div>div::before {
+  background-image: url("../assets/notes-image-dark/python-dark.svg");
+}
+
+
+/* =====================================================
+   HOVER
+===================================================== */
+
+.sidebar-java-icon>div>a:hover,
+.sidebar-java-icon>div>div:hover,
+
+.sidebar-javascript-icon>div>a:hover,
+.sidebar-javascript-icon>div>div:hover,
+
+.sidebar-spring-icon>div>a:hover,
+.sidebar-spring-icon>div>div:hover,
+
+.sidebar-python-icon>div>a:hover,
+.sidebar-python-icon>div>div:hover {
+  text-decoration: none;
+}

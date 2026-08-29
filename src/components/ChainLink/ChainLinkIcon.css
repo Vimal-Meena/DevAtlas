@@ -1,0 +1,57 @@
+.chain-link-icon {
+    position: relative;
+    display: inline-block;
+    transform: rotate(-45deg);
+    perspective: 600px;
+}
+
+/* Common chain piece */
+.chain-link {
+    position: absolute;
+    width: 48%;
+    height: 78%;
+    border-radius: 50%;
+    border: 14px solid #087fc1;
+
+    background: transparent;
+
+    box-shadow:
+        inset 4px 4px 8px rgba(255, 255, 255, 0.8),
+        inset -6px -8px 12px rgba(0, 45, 100, 0.8),
+        5px 8px 12px rgba(0, 0, 0, 0.35);
+
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.7),
+            rgba(0, 150, 230, 0.2) 35%,
+            rgba(0, 60, 150, 0.5) 70%,
+            rgba(0, 180, 240, 0.7)
+        );
+}
+
+/* Back link */
+.chain-link-back {
+    left: 8%;
+    top: 8%;
+    transform: rotate(90deg);
+    z-index: 1;
+}
+
+/* Front link */
+.chain-link-front {
+    right: 8%;
+    bottom: 8%;
+    transform: rotate(90deg);
+    z-index: 2;
+}
+
+/* Inner hole */
+.chain-link-inner {
+    position: absolute;
+    inset: 14px;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow:
+        inset 0 0 10px rgba(0, 20, 80, 0.7);
+}
